@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import url("https://cdn.boxicons.com/fonts/basic/boxicons.min.css");
+
+@layer components {
+  #root {
+    @apply bg-gray-900 h-screen flex items-center justify-center flex-wrap;
+  }
+  .music-player {
+    @apply bg-gray-950 text-gray-100 w-100 py-6 px-9 text-center;
+  }
+}
