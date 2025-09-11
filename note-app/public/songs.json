@@ -4,5 +4,29 @@
     "artist": "Bibi Babydoll & DJ Brunin XM",
     "cover": "/thumbnail.png",
     "source": "/music/Automotivo-Bibi-Fogosa-SLOWED-REVERB.mp3"
+  },
+  {
+    "name": "Bad Habit Sped Up",
+    "artist": "Unknown",
+    "cover": "/thumbnail.png",
+    "source": "/music/bad-habit-sped-up.mp3"
+  },
+  {
+    "name": "Baixo x Yummi",
+    "artist": "Unknown",
+    "cover": "/thumbnail.png",
+    "source": "/music/BAIXO-x-YUMMI-P4nMusic.mp3"
+  },
+  {
+    "name": "Love Nwantiti Sped Up",
+    "artist": "ckay",
+    "cover": "/thumbnail.png",
+    "source": "/music/ckay-love-nwantiti-sped-up.mp3"
+  },
+  {
+    "name": "Collide Sped Up",
+    "artist": "Unknown",
+    "cover": "/thumbnail.png",
+    "source": "/music/Collide-Speed-Up.mp3"
   }
 ]
