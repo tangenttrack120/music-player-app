@@ -2,15 +2,17 @@
 @import url("https://cdn.boxicons.com/fonts/basic/boxicons.min.css");
 
 @theme {
-  --shadow-custom: 4px 8px rgba(200, 200, 200, 0.22);
-  --shadow-2xl-white: 0 10px 60px rgba(255, 255, 255, 0.25);
+  --shadow-circle: 4px 8px rgba(200, 200, 200, 0.22);
+  --shadow-thumbnail: 0 10px 60px rgba(255, 255, 255, 0.25);
+  --shadow-sthumb: 0 5px 5px rgba(200, 200, 200, 0.22);
+  --shadow-controls: 0 10px 20px rgba(200, 200, 200, 0.22);
 }
 @layer components {
   #root {
     @apply bg-gray-900 h-screen flex items-center justify-center flex-wrap;
   }
   .music-player {
-    @apply bg-gray-700 text-gray-100 w-100 py-6 px-9 text-center;
+    @apply bg-gray-700 text-gray-100 w-100 py-6 px-9 text-center rounded-3xl;
   }
   .nav-bar {
     @apply block;
@@ -19,15 +21,30 @@
     @apply flex justify-between mb-7;
   }
   .circle {
-    @apply rounded-[50%] w-10 h-10 leading-10 bg-gray-400 text-gray-200 shadow-custom text-2xl;
+    @apply rounded-[50%] w-10 h-10 leading-10 bg-gray-400 text-gray-200 shadow-circle text-2xl cursor-pointer;
   }
   .song-thumbnail-container {
     @apply flex justify-center;
   }
   .song-thumbnail {
-    @apply w-55 h-55 rounded-full object-cover object-[0%_40%] border-gray-200 border-4 shadow-2xl-white;
+    @apply w-55 h-55 rounded-full object-cover object-[0%_40%] border-gray-200 border-4 shadow-thumbnail;
   }
   .song-name {
     @apply text-3xl;
+  }
+  .song-progress {
+    @apply appearance-none w-[100%] h-1.5 bg-gray-800 rounded-b-sm cursor-pointer my-10;
+  }
+  .song-progress::-webkit-slider-thumb {
+    @apply appearance-none bg-gray-500 w-5 h-5 rounded-full border-gray-800 border-4;
+  }
+  .controls {
+    @apply flex justify-center items-center;
+  }
+  .controls div {
+    @apply w-15 h-15 m-5 bg-slate-800 inline-flex items-center justify-center rounded-full shadow-controls cursor-pointer ease-in-out duration-300 hover:scale-[1.1];
+  }
+  .controls div:nth-child(2) {
+    @apply scale-[1.1] bg-slate-900 ease-in-out duration-300 hover:scale-[1.2];
   }
 }
