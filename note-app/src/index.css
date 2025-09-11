@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url("https://cdn.boxicons.com/fonts/basic/boxicons.min.css");
 
 @theme {
   --shadow-circle: 4px 8px rgba(200, 200, 200, 0.22);
@@ -24,7 +23,7 @@
     @apply rounded-[50%] w-10 h-10 leading-10 bg-gray-400 text-gray-200 shadow-circle text-2xl cursor-pointer;
   }
   .song-thumbnail-container {
-    @apply flex justify-center;
+    @apply flex justify-center mb-5;
   }
   .song-thumbnail {
     @apply w-55 h-55 rounded-full object-cover object-[0%_40%] border-gray-200 border-4 shadow-thumbnail;
