@@ -1,11 +1,33 @@
 @import "tailwindcss";
 @import url("https://cdn.boxicons.com/fonts/basic/boxicons.min.css");
 
+@theme {
+  --shadow-custom: 4px 8px rgba(200, 200, 200, 0.22);
+  --shadow-2xl-white: 0 10px 60px rgba(255, 255, 255, 0.25);
+}
 @layer components {
   #root {
     @apply bg-gray-900 h-screen flex items-center justify-center flex-wrap;
   }
   .music-player {
-    @apply bg-gray-950 text-gray-100 w-100 py-6 px-9 text-center;
+    @apply bg-gray-700 text-gray-100 w-100 py-6 px-9 text-center;
+  }
+  .nav-bar {
+    @apply block;
+  }
+  .nav {
+    @apply flex justify-between mb-7;
+  }
+  .circle {
+    @apply rounded-[50%] w-10 h-10 leading-10 bg-gray-400 text-gray-200 shadow-custom text-2xl;
+  }
+  .song-thumbnail-container {
+    @apply flex justify-center;
+  }
+  .song-thumbnail {
+    @apply w-55 h-55 rounded-full object-cover object-[0%_40%] border-gray-200 border-4 shadow-2xl-white;
+  }
+  .song-name {
+    @apply text-3xl;
   }
 }
