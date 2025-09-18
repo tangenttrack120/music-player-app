@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 
-function App() {
+function MPlayer() {
   // State to hold the array of song objects fetched from the JSON file.
   const [songs, setSongs] = useState([]);
   // State to keep track of the index of the currently playing song in the 'songs' array.
@@ -227,4 +227,4 @@ function App() {
   );
 }
 
-export default App;
+export default MPlayer;
